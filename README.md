@@ -1,46 +1,34 @@
-Olá! Eu sou Paloma Santos 👋
+## Paloma Araújo dos Santos
 
-Sou estudante de Ciência de Dados e atuo profissionalmente com Inteligência de Mercado, utilizando dados para entender o comportamento do negócio e apoiar decisões estratégicas. Minha jornada na área começou com análise de indicadores e desenvolvimento de dashboards, mas hoje meu foco está cada vez mais na análise de dados, modelagem analítica e raciocínio estatístico aplicado a problemas reais.
+**Analista de Inteligência de Mercado & Business Analytics | Power BI · SQL · DAX · Python**
 
-🎓 Minha jornada de aprendizado
+Analista de Inteligência de Mercado e Business Analytics com trajetória construída integralmente na área de dados, evoluindo de Jovem Aprendiz a Analista Pleno em pouco mais de dois anos. Atuo na estruturação de ambientes analíticos que apoiam decisões comerciais, financeiras e estratégicas, conectando dados às necessidades das áreas de negócio por meio de indicadores, estudos analíticos e dashboards executivos.
 
-Atualmente curso Ciência de Dados, aprofundando conhecimentos em análise de dados, estatística, modelagem analítica e fundamentos de computação. Paralelamente, venho desenvolvendo projetos e estudos práticos que envolvem organização de dados, exploração analítica e construção de soluções baseadas em dados.
+O que mais me motiva na área de dados é transformar informações em conhecimento para apoiar decisões estratégicas. Gosto de explorar bases de dados, identificar padrões, tendências e oportunidades de negócio, conectando indicadores ao contexto da empresa. Mais do que construir dashboards, busco compreender o impacto que cada análise pode gerar e como os dados podem contribuir para decisões mais assertivas e orientadas por evidências.
 
-💡 O que mais me interessa na área
+Tenho experiência na construção de KPIs, modelagem de dados, análise de rentabilidade, performance comercial, comportamento de clientes, indicadores financeiros e inteligência de mercado, com atuação próxima às áreas Comercial, Financeira, Produtos, Marketing e Liderança.
 
-Gosto especialmente de entender padrões, tendências e comportamentos escondidos nos dados.
+---
 
-Mais do que construir dashboards, me interessa compreender o impacto que os indicadores têm nas decisões do negócio e como os dados podem ajudar áreas estratégicas a enxergarem oportunidades, riscos e melhorias de forma mais clara.
+### Ferramentas & Tecnologias
 
-Tenho bastante interesse em:
+**BI & Visualização**
+`Power BI` `DAX` `Power Query` `Excel` `Figma`
 
-Inteligência de Negócios (BI),
-Analytics,
-análise de performance,
-comportamento de vendas,
-métricas estratégicas,
-automação analítica,
-e ciência de dados aplicada ao negócio.
+**Dados & Modelagem**
+`SQL` `Python (Pandas)` `ETL` `Modelagem de Dados` `Data Cleaning`
 
-💻 Ferramentas e tecnologias que utilizo
+**Automação & Tecnologia**
+`n8n` `APIs`
 
-Tenho buscado construir uma base sólida nas principais ferramentas utilizadas em análise de dados e ciência de dados:
+---
 
-Linguagens e consultas
-Python (análise exploratória e manipulação de dados)
-SQL (consultas e exploração de bases)
+### Formação
 
-Análise e visualização de dados
-Power BI
-Excel
-Figma (prototipação e estrutura visual para dashboards)
+Tecnólogo em Ciência de Dados — Anhanguera *(em andamento, conclusão 12/2027)*
 
-Tratamento e automação de dados
-Power Query
-n8n
+---
 
-🚀 Objetivo profissional
+### Contato & Links
 
-Meu objetivo é evoluir continuamente na área de Dados, unindo análise, estratégia e tecnologia para desenvolver soluções que gerem impacto real no negócio.
-
-Este repositório reúne projetos, estudos e análises que fazem parte da minha trajetória de aprendizado e da minha evolução profissional em Dados, Analytics e Inteligência de Negócios.
+[LinkedIn](https://www.linkedin.com/in/paloma-araújo-579289209) · [Portfólio](https://paloma-analytics.github.io/) · palomasantosmaster@gmail.com
