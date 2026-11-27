@@ -91,14 +91,6 @@ Colégio Técnico Standard
 
 ---
 
-## 🏆 Reconhecimentos
-
-**Aluna Destaque — Escola Estadual Padre Afonso Paschotte (2018)**
-
-Reconhecimento pelo melhor desempenho acadêmico da instituição no ano de 2018, com a maior média entre os estudantes.
-
----
-
 ## 🌱 Atualmente Estudando
 
 - Estatística aplicada à análise de dados
